@@ -3,3 +3,5 @@ Orange
 Red
 Green
 Blue
+Indigo
+Violet
